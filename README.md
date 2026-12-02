@@ -16,11 +16,12 @@
 
 
 
- 使用方法
+# 使用方法
+
 将以下任意链接复制到常见的 IPTV 播放壳（如 酷9、云影空蒙、IPTV Pro、APTV、mytv 等）的 EPG 设置（注意格式是xml）中即可使用：
 
-版本说明	EPG 地址
-| 无节目描述版 | https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc.xml.gz
-无节目描述版	https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc.xml.gz
-含节目描述版	https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc-desc.xml.gz
-suming 维护版	https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/refs/heads/main/epg.xml
+| 版本说明 | EPG 地址 |
+| ---- | ---- |
+| **无节目描述版** | https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc.xml.gz |
+| **含节目描述版** | https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc-desc.xml.gz |
+| **suming 维护版** | https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/xml/refs/heads/main/epg.xml |
