@@ -11,7 +11,7 @@
 | ------ | ---- | -------- |
 | SDM-Unicast.m3u | 山东移动单播源（m3u8版） | [[订阅](https://gh-proxy.org/https://github.com/wanghe1108/IPTV/blob/main/SDM-Unicast-Rtsp.m3u)]|
 | SDM-Unicast.m3u | 山东移动单播源（RTSP版） | [[订阅](https://gh-proxy.org/https://github.com/SD-IPTV/IPTV/blob/main/%E5%B1%B1%E4%B8%9C%E7%A7%BB%E5%8A%A8IPTV.m3u)]|
-| SDT-Unicast.m3u | 山东电信单播源（通用版） | [[订阅](https://gh-proxy.org/https://github.com/wanghe1108/IPTV/blob/main/SDM-Unicast-Rtsp.m3u)]|
+| SDT-Unicast.m3u | 山东电信单播源（通用版） | [[订阅](https://gh-proxy.org/https://github.com/SD-IPTV/IPTV/blob/main/%E5%B1%B1%E4%B8%9C%E7%94%B5%E4%BF%A1IPTV.m3u))]|
 
 
 
